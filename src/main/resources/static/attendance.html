@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Management</title>
+</head>
+
+<body>
+
+<h2>Attendance Management</h2>
+
+Employee ID
+<input type="number" id="employeeId"><br><br>
+
+Date
+<input type="date" id="attendanceDate"><br><br>
+
+Status
+<select id="status">
+    <option>Present</option>
+    <option>Absent</option>
+    <option>Leave</option>
+</select>
+
+<br><br>
+
+<button onclick="addAttendance()">Save Attendance</button>
+
+<hr>
+
+<table border="1">
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Employee ID</th>
+<th>Date</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody id="attendanceTableBody">
+
+</tbody>
+
+</table>
+
+<script src="attendance.js"></script>
+
+</body>
+</html>
